@@ -1,1 +1,0 @@
-{"contests":[{"id":1,"manifest":"manifests/contests/1-f86f1b2ac57e50f5.enc","problem_count":1,"problems":[{"id":1,"letter":"A","title":"A + B Problem"}],"title":"入门训练赛"}],"problems":[{"id":1,"memory_limit":262144,"tags":["入门","数学"],"time_limit":1000,"title":"A + B Problem","type":"default"}],"public_tags":true,"site_title":"Training Archive","version":1}
